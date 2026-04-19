@@ -1,0 +1,13 @@
+{
+	"ACA5E.AutomateConditions.Name": "Automate Conditions",
+	"ACA5E.AutomateConditions.Hint": "Automatically apply advantage or disadvantage based on A5e conditions (blinded, prone, poisoned, etc.).",
+
+	"ACA5E.AutomateFatigue.Name": "Automate Fatigue",
+	"ACA5E.AutomateFatigue.Hint": "Apply roll penalties from Fatigue levels (level 1 = disadvantage on checks; level 3 = disadvantage on attacks and saves).",
+
+	"ACA5E.AutomateStrife.Name": "Automate Strife",
+	"ACA5E.AutomateStrife.Hint": "Apply roll penalties from Strife levels (level 1 = disadvantage on saves; level 3 = disadvantage on checks).",
+
+	"ACA5E.Debug.Name": "Debug Logging",
+	"ACA5E.Debug.Hint": "Print detailed condition evaluation results to the browser console."
+}
